@@ -1,5 +1,5 @@
 Welcome to the parkslope-coop wiki!
-this home page will move. just putting my thoughts down
+this page will move. just putting my thoughts down
 
 # roadmap
 
@@ -11,7 +11,11 @@ call this
 ### product
 1. apple endpoint
     producepricetimeline?search=apple # returns all apples
+
 2. front end to display line chart
+react-chartjs-2 for front end
+
+https://react-chartjs-2.js.org/
 
 ### infra
 3. backfill all historical produce items
