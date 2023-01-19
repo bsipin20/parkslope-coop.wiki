@@ -18,6 +18,13 @@ call this
     
 4. scheduled job to update database with new produce items daily
 
+5. CI for making PRs
+
+6. deploy on render.com? or fly.io?
+
+merges to master view a dev environment?
+
+
     
 
 
