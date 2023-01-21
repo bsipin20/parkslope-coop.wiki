@@ -4,8 +4,10 @@ this page will move. just putting my thoughts down
 # roadmap
 
 architecture of backend for parkslopecoop-prices
+<img width="857" alt="Screenshot 2023-01-21 at 4 47 52 PM" src="https://user-images.githubusercontent.com/22480551/213888255-cce8dabc-9fd0-4e17-98bf-445e0e51622c.png">
 
-<img width="890" alt="Screenshot 2023-01-21 at 4 42 27 PM" src="https://user-images.githubusercontent.com/22480551/213888125-c6e89b44-c2b0-4826-9792-e044189d0780.png">
+
+
 
 
 other notes
